@@ -1,0 +1,27 @@
+{
+  "name": "green-network",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js web application serving a static landing page with WebSocket and health endpoints, designed for container PaaS deployment",
+  "main": "index.js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "ws": "^8.21.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "web",
+    "websocket",
+    "static-site",
+    "container",
+    "paas"
+  ],
+  "license": "UNLICENSED"
+}
